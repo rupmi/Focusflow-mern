@@ -355,3 +355,17 @@ Potential improvements:
 ## License
 
 This project is provided for learning and portfolio purposes. Add a license file if you intend to distribute it under specific terms.
+
+𝐴𝑟𝑐ℎ𝑖𝑡𝑒𝑐𝑡𝑢𝑟𝑒:
+          React Frontend
+                 ↓
+   Dashboard · Task Forms · Filters
+                 ↓
+      Express + Node.js API
+                 ↓
+ Routes · Controllers · Validation
+          · Error Handling
+                 ↓
+         MongoDB Database
+                 ↓
+ Mongoose Task Model · Persistent Records
